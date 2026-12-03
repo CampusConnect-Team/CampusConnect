@@ -105,7 +105,6 @@ The initial low-fidelity wireframes will include the following screens:
 5. Organizations Screen
 6. Saved Screen
 7. Profile Screen
-
 ![CampusConnect Mobile App Wireframes](CampusConnect%20Mobile%20App%20Wireframes.png)
 
 # Digital Wireframes
@@ -114,7 +113,7 @@ The initial low-fidelity wireframes will include the following screens:
 
 # Interactive Prototype
 
-![CampusConnect Prototype](CampusConnect%20Prototype.gif)
+![CampusConnect Prototype](CampusConnect%20App%20Flow%20Animation.gif)
 
 # Build Notes
 
