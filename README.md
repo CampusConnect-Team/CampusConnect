@@ -44,3 +44,42 @@ See [project_spec.md](project_spec.md).
 
 ## Additional Notes
 The first version of CampusConnect will focus on the required features. Sample organization data will be used where university-specific API access is unavailable.
+
+
+# CampusConnect
+
+## About
+CampusConnect is a student-focused mobile application designed to help college students stay connected with their university communities.
+
+The app allows students to discover campus events, explore student organizations, select their university, and manage a basic student profile.
+
+## Features
+- Select a university
+- Browse upcoming campus events
+- View event details
+- Discover student organizations
+- Search events and organizations
+- Navigate between Home, Events, Clubs, Saved, and Profile
+- Save student profile information locally
+
+## Technologies Used
+- Android Studio
+- Kotlin
+- XML
+- GitHub
+
+## Build Progress
+### Progress Video 1
+[Watch Build Progress Video 1](https://www.loom.com/share/8a72ea56c2be45a2ba3681f57e65c2b0)
+
+### Progress Video 2
+[Watch Build Progress Video 2](https://www.loom.com/share/67a001bcd8c94664a21825c3083b583b)
+
+## Future Improvements
+- Implement functional saved favorites
+- Integrate a live events API
+- Expand university and organization information
+- Add additional student profile features
+
+## Team
+CampusConnect Team
