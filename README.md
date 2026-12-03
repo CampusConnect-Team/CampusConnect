@@ -27,18 +27,20 @@ See [project_spec.md](project_spec.md).
 
 ## Wireframes
 - [x] Create initial app wireframes.
-- [x] Include university selection, home, events, event details, organizations, saved, and profile screens.
+- [x] Include all seven app screens.
 
 ![CampusConnect Wireframes](CampusConnect%20Mobile%20App%20Wireframes.png)
 
 ## Bonus Features
-## Bonus Features
+
+- [x] Digital wireframes/mockups.
+- [x] Animated prototype walkthrough.
 
 ### Digital Mockups
 ![CampusConnect Digital Mockups](CampusConnect%20Digital%20Mockups.png)
 
 ### Prototype Walkthrough
-![CampusConnect Prototype](CampusConnect%20Prototype.gif)
+![CampusConnect Prototype](CampusConnect%20App%20Flow%20Animation.gif)
 
 ## Additional Notes
 The first version of CampusConnect will focus on the required features. Sample organization data will be used where university-specific API access is unavailable.
