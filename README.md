@@ -46,7 +46,7 @@ See [project_spec.md](project_spec.md).
 The first version of CampusConnect will focus on the required features. Sample organization data will be used where university-specific API access is unavailable.
 
 
-# CampusConnect
+# CampusConnect Milestone 2
 
 ## About
 CampusConnect is a student-focused mobile application designed to help college students stay connected with their university communities.
