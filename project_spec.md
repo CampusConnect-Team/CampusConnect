@@ -127,3 +127,23 @@ The initial low-fidelity wireframes will include the following screens:
 # License
 
 Copyright 2026 CampusConnect. All rights reserved.
+
+
+## Milestone 2 Progress
+
+### Completed Features
+- [x] University selection
+- [x] Event details
+- [x] Search events and organizations
+- [x] Home, Events, and Clubs navigation
+- [x] Student profile with local saving
+
+### Build Progress Videos
+
+1. [Build Progress Video 1](https://www.loom.com/share/8a72ea56c2be45a2ba3681f57e65c2b0)
+
+2. [Build Progress Video 2](https://www.loom.com/share/67a001bcd8c94664a21825c3083b583b)
+
+### Future Improvements
+- [ ] Functional saved favorites
+- [ ] Live API integration
