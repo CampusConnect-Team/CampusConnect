@@ -110,11 +110,11 @@ The initial low-fidelity wireframes will include the following screens:
 
 # Digital Wireframes
 
-Optional: Insert digital mockups of the app screens here.
+![CampusConnect Digital Mockups](CampusConnect%20Digital%20Mockups.png)
 
 # Interactive Prototype
 
-Optional: Insert a GIF or video demonstrating navigation between the app screens.
+![CampusConnect Prototype](CampusConnect%20Prototype.gif)
 
 # Build Notes
 
