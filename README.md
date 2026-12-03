@@ -32,8 +32,13 @@ See [project_spec.md](project_spec.md).
 ![CampusConnect Wireframes](CampusConnect%20Mobile%20App%20Wireframes.png)
 
 ## Bonus Features
-- [ ] Digital wireframes/mockups.
-- [ ] Interactive prototype GIF or video.
+## Bonus Features
+
+### Digital Mockups
+![CampusConnect Digital Mockups](CampusConnect%20Digital%20Mockups.png)
+
+### Prototype Walkthrough
+![CampusConnect Prototype](CampusConnect%20Prototype.gif)
 
 ## Additional Notes
 The first version of CampusConnect will focus on the required features. Sample organization data will be used where university-specific API access is unavailable.
